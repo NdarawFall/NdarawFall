@@ -1,54 +1,84 @@
+# Bonjour, moi c'est Ndaraw 👋
+
 ### Développeur Front-End · UI/UX Designer
 
-Je suis un développeur Front-End et UI/UX Designer passionné par la création d'interfaces **modernes, intuitives et soignées**.
+Je conçois et développe des interfaces web **modernes, accessibles et animées**, où le design rencontre la technologie.
 
-J'aime travailler à la rencontre du **design et du développement**, en transformant des idées et des maquettes en expériences web fonctionnelles et responsives.
+Actuellement, je travaille principalement sur des applications **SaaS, dashboard, animations**, transformant les idées et les maquettes en expériences digitales performantes.
 
-Je m'intéresse particulièrement aux **SaaS, applications web et interfaces interactives**, avec une attention portée à l'expérience utilisateur, aux détails visuels et aux animations.
+<p align="left">
+  <a href="mailto:ndarawfall@gmail.com">
+    <img src="https://img.shields.io/badge/Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/NdarawFall">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/ndaraw-fall">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
----
+## À propos de moi
 
-## 🛠️ Compétences
+- 🎨 Je transforme des maquettes en interfaces web soignées
+- ⚡ J'aime créer des expériences fluides avec Angular, Next.js et GSAP
+- 🧩 J'accorde une attention particulière à l'accessibilité et au responsive design
+- 🚀 J'explore les outils IA pour accélérer la création de produits
+- 🖥️ J'utilise Blender et le montage vidéo pour donner vie à mes idées
 
-### Development
+## 🛠️ Stack principale
 
 <table>
-<tr>
-<td align="center"><img src="https://cdn.simpleicons.org/angular/DD0031" width="40"><br>Angular</td>
-<td align="center"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="40"><br>Next.js</td>
-<td align="center"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="40"><br>TypeScript</td>
-<td align="center"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="40"><br>Tailwind</td>
-<td align="center"><img src="https://cdn.simpleicons.org/gsap/88CE02" width="40"><br>GSAP</td>
-<td align="center"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="40"><br>Supabase</td>
-</tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/angular/DD0031" width="45" alt="Angular"><br>
+      <sub><b>Angular</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="45" alt="Next.js"><br>
+      <sub><b>Next.js</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/typescript/3178C6" width="45" alt="TypeScript"><br>
+      <sub><b>TypeScript</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="45" alt="Tailwind CSS"><br>
+      <sub><b>Tailwind</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/gsap/88CE02" width="45" alt="GSAP"><br>
+      <sub><b>GSAP</b></sub>
+    </td>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="45" alt="Supabase"><br>
+      <sub><b>Supabase</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" alt="Figma"><br>
+      <sub><b>Figma</b></sub>
+    </td>
+  </tr>
 </table>
 
-### Design
+## 📊 Activité GitHub
 
-<table>
-<tr>
-<td align="center"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="40"><br>Figma</td>
-</tr>
-</table>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=NdarawFall&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NdarawFall&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés">
+</p>
 
-**UI/UX Design · Design d'interfaces**
+## 🎯 Objectif actuel
 
----
+Je cherche à collaborer sur des **produits numériques ambitieux** et à rejoindre des projets autour de :
 
-## 🎨 Autres passions
+- Développement d'interfaces modernes
+- Design et prototypage UI/UX
+- Applications SaaS et expériences interactives
+- Animation web et amélioration de l'expérience utilisateur
 
-**Blender · Montage vidéo · IA**
-
----
-
-## 💡 Ce que je recherche
-
-Je suis ouvert aux **opportunités professionnelles, collaborations et projets** autour du développement web, du UI/UX et de la création de produits digitaux.
-
----
-
-<div align="center">
-
-**Design × Code**
-
-</div>
+<p align="center">
+  <b>Design × Code × Expérience utilisateur</b>
+</p>
