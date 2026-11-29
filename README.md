@@ -18,10 +18,10 @@
 
 > Comme dans un jeu en blocs, chaque détail compte : je construis des interfaces **utiles, soignées et agréables à explorer**.
 
-- 🖥️ Je développe des interfaces web modernes et responsives.
-- 🎨 J’aime passer de la maquette à une expérience interactive.
-- ✨ Je porte une attention particulière aux détails visuels, aux animations et à l’expérience utilisateur.
-- 🚀 Je m’intéresse aux applications SaaS et aux produits numériques.
+- Je développe des interfaces web modernes et responsives.
+- J’aime passer de la maquette à une expérience interactive.
+- Je porte une attention particulière aux détails visuels, aux animations et à l’expérience utilisateur.
+- Je m’intéresse aux applications SaaS et aux produits numériques.
 
 ---
 
@@ -51,12 +51,8 @@
 
 ## 🎯 Prochaine quête
 
-Je suis ouvert aux **opportunités, collaborations et projets** autour du développement web, du design UI/UX et de la création de produits digitaux.
+Je souhaite contribuer à des projets qui associent **développement front-end, design d’interface et expérience utilisateur**. Je suis particulièrement intéressé par la création d’applications SaaS, de produits numériques et d’interfaces interactives, de la conception des écrans jusqu’à leur intégration responsive.
 
-<div align="center">
+Je suis ouvert aux **opportunités professionnelles, collaborations et projets** où je peux apporter mon œil UI/UX, mon souci du détail et mon envie de construire des expériences web claires et agréables à utiliser.
 
-### ░▒▓ Merci d’être passé·e ! ▓▒░
-
-**Un bloc à la fois.** 🟩🟫🟩
-
-</div>
+**Un projet en tête ? Écris-moi : [ndarawpro@gmail.com](mailto:ndarawpro@gmail.com).**
