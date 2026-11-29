@@ -1,84 +1,62 @@
-# Bonjour, moi c'est Ndaraw 👋
+<div align="center">
 
-### Développeur Front-End · UI/UX Designer
+# ░▒▓ **NDARAW FALL** ▓▒░
 
-Je conçois et développe des interfaces web **modernes, accessibles et animées**, où le design rencontre la technologie.
+### 🟩 Développeur Front-End &nbsp;·&nbsp; UI/UX Designer
 
-Actuellement, je travaille principalement sur des applications **SaaS, dashboard, animations**, transformant les idées et les maquettes en expériences digitales performantes.
+**Je transforme des idées en expériences web pixel-perfect.**
 
-<p align="left">
-  <a href="mailto:ndarawfall@gmail.com">
-    <img src="https://img.shields.io/badge/Me_contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://github.com/NdarawFall">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/ndaraw-fall">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+`▰ DESIGN` &nbsp; `▰ CODE` &nbsp; `▰ CRÉATIVITÉ`
 
-## À propos de moi
+[![Email](https://img.shields.io/badge/✉️_Me_contacter-ndarawpro%40gmail.com-2ea44f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ndarawpro@gmail.com)
 
-- 🎨 Je transforme des maquettes en interfaces web soignées
-- ⚡ J'aime créer des expériences fluides avec Angular, Next.js et GSAP
-- 🧩 J'accorde une attention particulière à l'accessibilité et au responsive design
-- 🚀 J'explore les outils IA pour accélérer la création de produits
-- 🖥️ J'utilise Blender et le montage vidéo pour donner vie à mes idées
+</div>
 
-## 🛠️ Stack principale
+---
+
+## 🧱 À propos
+
+> Comme dans un jeu en blocs, chaque détail compte : je construis des interfaces **utiles, soignées et agréables à explorer**.
+
+- 🖥️ Je développe des interfaces web modernes et responsives.
+- 🎨 J’aime passer de la maquette à une expérience interactive.
+- ✨ Je porte une attention particulière aux détails visuels, aux animations et à l’expérience utilisateur.
+- 🚀 Je m’intéresse aux applications SaaS et aux produits numériques.
+
+---
+
+## 🧰 Mon inventaire
 
 <table>
   <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/angular/DD0031" width="45" alt="Angular"><br>
-      <sub><b>Angular</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/nextdotjs/000000" width="45" alt="Next.js"><br>
-      <sub><b>Next.js</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/typescript/3178C6" width="45" alt="TypeScript"><br>
-      <sub><b>TypeScript</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="45" alt="Tailwind CSS"><br>
-      <sub><b>Tailwind</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/gsap/88CE02" width="45" alt="GSAP"><br>
-      <sub><b>GSAP</b></sub>
-    </td>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="45" alt="Supabase"><br>
-      <sub><b>Supabase</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="100">
-      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" alt="Figma"><br>
-      <sub><b>Figma</b></sub>
-    </td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/angular/DD0031" width="42" height="42" alt="Angular"><br><b>Angular</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/nextdotjs/000000" width="42" height="42" alt="Next.js"><br><b>Next.js</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/typescript/3178C6" width="42" height="42" alt="TypeScript"><br><b>TypeScript</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="42" height="42" alt="Tailwind CSS"><br><b>Tailwind CSS</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/gsap/88CE02" width="42" height="42" alt="GSAP"><br><b>GSAP</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/supabase/3ECF8E" width="42" height="42" alt="Supabase"><br><b>Supabase</b></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/figma/F24E1E" width="42" height="42" alt="Figma"><br><b>Figma</b></td>
   </tr>
 </table>
 
-## 📊 Activité GitHub
+---
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=NdarawFall&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NdarawFall&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés">
-</p>
+## 🎨 À côté du clavier
 
-## 🎯 Objectif actuel
+[![Blender](https://img.shields.io/badge/Blender-✦_Modélisation-F5792A?style=for-the-badge&logo=blender&logoColor=white)](https://www.blender.org/)
+[![Montage vidéo](https://img.shields.io/badge/🎬_Montage_vidéo-Création-6E56CF?style=for-the-badge)](#)
+[![IA](https://img.shields.io/badge/🤖_IA-Exploration-2563EB?style=for-the-badge)](#)
 
-Je cherche à collaborer sur des **produits numériques ambitieux** et à rejoindre des projets autour de :
+---
 
-- Développement d'interfaces modernes
-- Design et prototypage UI/UX
-- Applications SaaS et expériences interactives
-- Animation web et amélioration de l'expérience utilisateur
+## 🎯 Prochaine quête
 
-<p align="center">
-  <b>Design × Code × Expérience utilisateur</b>
-</p>
+Je suis ouvert aux **opportunités, collaborations et projets** autour du développement web, du design UI/UX et de la création de produits digitaux.
+
+<div align="center">
+
+### ░▒▓ Merci d’être passé·e ! ▓▒░
+
+**Un bloc à la fois.** 🟩🟫🟩
+
+</div>
